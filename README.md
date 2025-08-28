@@ -125,4 +125,6 @@ Contributions are welcome!
 Feel free to reach out for any questions or discussions:
 
 - Email: abdoneuer67@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mahmoud-ahmed-3291b7229/
+- LinkedIn: www.linkedin.com/in/abdallah-ahmed-013b6b228
+
+
